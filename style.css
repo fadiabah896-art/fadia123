@@ -1,0 +1,189 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+   
+
+}
+.main{
+    
+    min-height: 300px;
+    width: 100%;
+    background-image: url(5image\ for\ site.png);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.logo{
+      color: rgb(255, 255, 255);
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+    padding-top: 20px;
+    padding-left: 20px;
+    font-weight: 900;
+    font-size: 100px;
+}
+.main2{
+    
+    min-height: 140vh;
+    width: 100%;
+    background-color: rgb(36, 11, 88);
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+.livres{
+    width: 200px;
+margin-top: 60px;
+margin-left: 300px;
+
+
+ border-radius: 30px;
+ 
+}
+.livres:hover{
+    width: 250px;
+}
+
+.titre1{
+    color: white;
+    margin-left: 370px;
+    margin-top: 10px;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+} 
+.titre1:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+
+
+
+.ecole{
+    margin-left: 750px;
+    width: 200px;
+border-radius: 30px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+.ecole:hover{
+    width: 250px;
+}
+
+.titre2{
+    color: white;
+    margin-left: 820px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    
+} 
+.titre2:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+
+
+.parfum{
+    width: 200px;
+
+margin-left: 300px;
+
+ border-radius: 30px;
+
+
+ 
+}
+.parfum:hover{
+    width: 250px;
+}
+
+.titre3{
+    color: white;
+    margin-left: 370px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+} 
+.titre3:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+
+.chips{
+    width: 200px;
+margin-left: 750px;
+ border-radius: 30px;
+ 
+
+ 
+}
+.chips:hover{
+    width: 250px;
+}
+
+.titre4{
+
+  color: white;
+   font-family: Verdana, Geneva, Tahoma, sans-serif; 
+   margin-left: 820px;
+
+}
+
+  
+
+.titre4:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+
+.detergent{
+ width: 200px;   
+margin-left: 300px;
+ border-radius: 30px;
+
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+.detergent:hover{
+    width: 250px;
+}
+
+.titre5{
+    color: white;
+    margin-left: 370px;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+} 
+.titre5:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
+
+.jus{
+   
+width: 200px;
+ border-radius: 30px;
+margin-left: 750px;
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+ 
+}
+.jus:hover{
+    width: 250px;
+}
+
+.titre6{
+    color: white;
+   margin-left: 820px;
+  
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+   
+} 
+.titre6:hover{
+    color: rgb(255, 183, 0);
+    font-size: 30px;
+}
+
